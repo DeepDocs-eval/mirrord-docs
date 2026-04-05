@@ -16,7 +16,7 @@ When debugging, it’s often useful to know how a response was handled by mirror
 This option helps verify mirrord’s routing decisions and understand whether the intercepted traffic was forwarded to the local process or passed through to its original destination.
 
 ## Header behavior
-When enabled, the mirrord agent automatically adds a `mirrord-agent` header to HTTP responses handled by mirrord.
+When enabled, the mirrord agent automatically adds a `Mirrord-Agent` header to HTTP responses handled by mirrord.
 
 ### Possible values for the header:
 - `forwarded-to-client`: The mirrord agent intercepted the request, sent it to the local process, and then passed back the response (mirrord handled it).
